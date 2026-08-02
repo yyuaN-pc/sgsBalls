@@ -1,0 +1,49 @@
+{
+  "menu": {
+    "title": "⚔ 三国杀小球大战 ⚔",
+    "startButton": "开始对战"
+  },
+  "select": {
+    "title": "选择你的武将",
+    "vs": "VS",
+    "fightButton": "FIGHT!",
+    "randomButton": "随机",
+    "mapLabel": "地图",
+    "statsFormat": {
+      "hp": "❤ HP",
+      "spd": "⚡ SPD",
+      "atk": "⚔ ATK",
+      "cd": "⏱ CD"
+    }
+  },
+  "game": {
+    "mapLabelPrefix": "地图：",
+    "orientationBtnPortrait": "竖屏",
+    "orientationBtnLandscape": "横屏",
+    "watermark": "@YYUAN",
+    "resultTitle": "战斗结束",
+    "drawText": "平局",
+    "winnerPrefix": "🏆 ",
+    "resultHeaders": {
+      "damageDealt": "造成伤害",
+      "damageReceived": "受到伤害",
+      "healing": "治疗量"
+    },
+    "rematchButton": "再来一局",
+    "menuButton": "返回主菜单"
+  },
+  "heroNames": {
+    "simayi": "司马懿",
+    "huanggai": "黄盖",
+    "zhangfei": "张飞",
+    "guanyu": "关羽",
+    "zhenji": "甄姬",
+    "xusheng": "徐盛",
+    "machao": "马超"
+  },
+  "weaponHideNumbers": ["gudingdao.png", "wine.png", "machao_weapon.png"],
+  "heroAnimFrames": {
+    "zhenji": ["zhenji_normal_1.png", "zhenji_normal_2.png", "zhenji_normal_3.png", "zhenji_normal_4.png"],
+    "machao": ["machao_normal_1.png", "machao_normal_2.png", "machao_normal_3.png", "machao_normal_4.png"]
+  }
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "simayi",
+    "name": "司马懿",
+    "color": "#6a0dad",
+    "radius": 40,
+    "maxHP": 300,
+    "spd": 240,
+    "attackType": "drain",
+    "attackDamage": [20, 40],
+    "attackCD": 500,
+    "sprite": "simayi_normal.png",
+    "skill": {
+      "name": "反馈",
+      "description": "碰撞时随机吸取 20~40 HP，冷却 1 秒，受到伤害后短暂加速。",
+      "type": "onHit"
+    }
+  },
+  {
+    "id": "huanggai",
+    "name": "黄盖",
+    "color": "#b22222",
+    "radius": 40,
+    "maxHP": 400,
+    "spd": 180,
+    "attackType": "summon",
+    "attackDamage": [20, 50],
+    "attackCD": 3000,
+    "sprite": "huanggai_normal.png",
+    "skill": {
+      "name": "苦肉",
+      "description": "每 3 秒损失 20 HP，抽 2 张牌（20~50 攻击）",
+      "type": "timed"
+    }
+  },
+  {
+    "id": "guanyu",
+    "name": "关羽",
+    "color": "#228b22",
+    "radius": 40,
+    "maxHP": 400,
+    "spd": 170,
+    "attackType": "melee",
+    "attackDamage": [40, 50],
+    "attackCD": 1000,
+    "sprite": "guanyu_normal.png",
+    "skill": {
+      "name": "武圣",
+      "description": "每 8 秒进入红怒模式持续 2 秒，速度 ×3，伤害 ×3，CD减半",
+      "type": "timed"
+    }
+  },
+  {
+    "id": "zhangfei",
+    "name": "张飞",
+    "color": "#cc4400",
+    "radius": 40,
+    "maxHP": 400,
+    "spd": 200,
+    "attackType": "range",
+    "attackDamage": 15,
+    "attackCD": 150,
+    "sprite": "zhangfei_normal.png",
+    "skill": {
+      "name": "咆哮",
+      "description": "随时间增加和受伤积攒怒气，怒气 ≥5 时进入愤怒模式，免疫伤害并不断出【杀】。",
+      "type": "timed"
+    }
+  },
+  {
+    "id": "zhenji",
+    "name": "甄姬",
+    "color": "#4488cc",
+    "radius": 40,
+    "maxHP": 300,
+    "spd": 240,
+    "attackType": "summon",
+    "attackDamage": 33,
+    "attackCD": 5000,
+    "sprite": "zhenji_normal_1.png",
+    "skill": {
+      "name": "洛神",
+      "description": "每 5 秒进入技能形态，每隔 1 秒释放卡牌并快速位移。",
+      "type": "timed"
+    }
+  },
+  {
+    "id": "xusheng",
+    "name": "徐盛",
+    "color": "#cc8844",
+    "radius": 40,
+    "maxHP": 400,
+    "spd": 200,
+    "attackType": "summon",
+    "attackDamage": 0,
+    "attackCD": 0,
+    "sprite": "xusheng_normal.png",
+    "skill": {
+      "name": "破军",
+      "description": "拾取古锭刀旋转攻击，饮酒后移速提升、下次伤害增加。",
+      "type": "timed"
+    }
+  },
+  {
+    "id": "machao",
+    "name": "马超",
+    "color": "#cc6633",
+    "radius": 40,
+    "maxHP": 400,
+    "spd": 180,
+    "attackType": "summon",
+    "attackDamage": [40, 50],
+    "attackCD": 4000,
+    "sprite": "machao_normal_1.png",
+    "skill": {
+      "name": "铁骑",
+      "description": "背负4支长枪，每4秒投掷一支；捡起墙上的长枪后冲刺。",
+      "type": "timed"
+    }
+  }
+]

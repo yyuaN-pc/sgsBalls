@@ -1,0 +1,20 @@
+[
+  {
+    "id": "arena",
+    "name": "角斗场",
+    "width": 600,
+    "height": 600,
+    "spawnA": { "x": 150, "y": 150 },
+    "spawnB": { "x": 450, "y": 450 },
+    "backgroundColor": "#1a1a2e"
+  },
+  {
+    "id": "hydraulic_press",
+    "name": "液压机",
+    "width": 1000,
+    "height": 600,
+    "spawnA": { "x": 250, "y": 300 },
+    "spawnB": { "x": 750, "y": 300 },
+    "backgroundColor": "#2a1a1a"
+  }
+]
